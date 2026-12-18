@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software in academic work, please cite it as below."
+title: "Deformation Tracking: Optical Extensometer"
+version: "0.27"
+date-released: 2026-12-18
+authors:
+  - family-names: "Meluta"
+    given-names: "Vladyslav"
+repository-code: "https://github.com/VladMelyta/Deformation-Tracking"
